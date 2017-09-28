@@ -1,7 +1,3 @@
-# JSON
-
-Various helper classes- and functions for the JSON Objects Framework (`System.JSON`)
-
 ## Features ##
 ### General ####
 - Misc helper functions
