@@ -7,7 +7,7 @@
 - Pretty-print formatting with custom indentation settings
 
 ### IJSONArrayReader and IJSONObjectReader
-Encapsulates ```System.JSON.TJSONArray``` respectively ```System.JSON.TJSONObject``` and provides methods for strong-typed reading.
+Encapsulates ```System.JSON.TJSONArray``` respectively ```System.JSON.TJSONObject``` and provides methods for type-safe  reading.
 - Automatically keeps track of the current path and raises a meaningfull exception, if the accessed element's type did not match
 - Reads trivial JSON types (```Integer```, ```Int64```, ```Double```, ```String```, ```Boolean```)
 - Reads complex JSON types (```Array```, ```Object```)
@@ -16,7 +16,7 @@ Encapsulates ```System.JSON.TJSONArray``` respectively ```System.JSON.TJSONObjec
 - Supports default values (returns default-value if the accessed element does not exists, instead of raising an exception)
  
 ### IJSONArrayWriter and IJSONObjectWriter
-Encapsulates ```System.JSON.TJSONArray``` respectively ```System.JSON.TJSONObject``` and provides methods for strong-typed writing.
+Encapsulates ```System.JSON.TJSONArray``` respectively ```System.JSON.TJSONObject``` and provides methods for type-safe  writing.
 - Writes trivial JSON types (```Integer```, ```Int64```, ```Double```, ```String```, ```Boolean```, ```Null```)
 - Writes complex JSON types (```Array```, ```Object```)
   - Returns a new ```IJSONArrayWriter``` or ```IJSONObjectWriter``` for chained writing
