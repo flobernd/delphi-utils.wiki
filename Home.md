@@ -8,4 +8,6 @@ Helper classes for custom object-comparison implementations.
 Helper classes for the generic container classes `TArray` and `TList`.
 
 ### [[JSON|https://github.com/flobernd/delphi-utils/wiki/JSON]]
-Various helper classes- and functions for the JSON Objects Framework (`System.JSON`).
+Helper classes- and functions for the JSON Objects Framework (`System.JSON`)
+- Type-safe reading & writing with support for default values and chaining
+- Formatting
