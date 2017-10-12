@@ -44,7 +44,7 @@ begin
     .Comparing(Self.FS, Other.FS)
     .Comparing(Self.FI, Other.FI)
     .ComparingGeneric(Self.FE, Other.FE)
-    .ComparingGeneric<TDummyClass>(Self.FC, Other.FC,
+    .Comparing<TDummyClass>(Self.FC, Other.FC,
       function(const Left, Right: TDummyClass): Integer
       begin
         Result := Left.SomeCustomCompareFunction(Right);
