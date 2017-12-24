@@ -19,8 +19,8 @@ begin
   J.Sub(1);             // J = -1
 
   // We can use the atomic type just like a "normal" integer
-  V := I + J;          // V = 41
-  D := I / 4;          // D = 10.5
+  V := I + J;           // V = 41
+  D := I / 4;           // D = 10.5
 
   // DON'T DO THIS! Not atomic!
   I := J;
